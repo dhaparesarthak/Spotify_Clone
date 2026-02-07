@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Spotify Clone</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<div class="video-container">
+
+<video autoplay muted loop playsinline class="bg-video">
+<source src="video2.mp4" type="video/mp4">
+</video>
+
+<nav class="navbar">
+<div class="logo">
+<img src="./logo1.png">
+</div>
+
+<ul class="nav-links">
+<li><a href="#trending">Trending</a></li>
+<li><a href="#popular">Popular</a></li>
+<li><a href="#">Latest</a></li>
+<li><a href="#">About</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<h1>Feel The Music</h1>
+<p>Stream your favorite songs anytime</p>
+</div>
+
+</div>
+
+<!-- SLIDESHOW -->
+
+<h1 class="section-title" id="trending">Trending Songs</h1>
+
+
+    <div class="slideshow" id="fade-slides">
+        <div class="slide">
+            <img src="https://images.news18.com/ibnlive/uploads/2025/03/MixCollage-27-Mar-2025-04-27-PM-7101-2025-03-d0d8043335f19225f216cde07187828f.jpg" class="slide-img active">
+            <div class="caption">
+            <h2>Gehra Hua</h2>
+            <p>Arijit Singh</p>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="https://static.iwmbuzz.com/wp-content/uploads/2020/04/10-songs-of-atif-aslam-that-are-too-magnificent-to-miss.jpg" class="slide-img active">
+            <div class="caption">
+            <h2>Tere Bin</h2>
+            <p>Atif Aslam</p>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="https://cdn.thevoiceoffashion.com/article_images/6603c0bc84d71.jpg" class="slide-img active">
+            <div class="caption">
+            <h2>Halka Halka</h2>
+            <p>Sunidhi Chauhan</p>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="https://media.telanganatoday.com/wp-content/uploads/2024/09/mo.jpg" class="slide-img active">
+            <div class="caption">
+            <h2>Matargashti</h2>
+            <p>Mohit Chaunhan</p>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="https://www.hindustantimes.com/ht-img/img/2025/03/12/1600x900/sonu_nigam_1741752744629_1741752745014.jpg" class="slide-img active">
+            <div class="caption">
+            <h2>Kal Ho Naa Ho</h2>
+            <p>Sonu Nigam</p>
+            </div>
+        </div>
+        <div class="nav"><button class="btn prev">❮</button><button class="btn next">❯</button></div>
+            <div class="dots"></div>
+    </div>
+
+    <!-- Popular -->
+    <section class="popular-artists" id="popular">
+    <div class="section-header">
+        <h2>Popular Artists</h2>
+        <p>The most played artists this week</p>
+    </div>
+
+    <div class="artists-row">
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://images.news18.com/ibnlive/uploads/2025/03/MixCollage-27-Mar-2025-04-27-PM-7101-2025-03-d0d8043335f19225f216cde07187828f.jpg" alt="Arijit Singh">
+            </div>
+            <div class="artist-name">Arijit Singh</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://static.iwmbuzz.com/wp-content/uploads/2020/04/10-songs-of-atif-aslam-that-are-too-magnificent-to-miss.jpg" alt="Atif Aslam">
+            </div>
+            <div class="artist-name">Atif Aslam</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://images.news18.com/news18marathi/uploads/2025/08/sunidhi-chauhan-2025-08-09eb5f8ea65492636180918724962288.jpg" alt="Sunidhi Chauhan">
+            </div>
+            <div class="artist-name">Sunidhi Chauhan</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://media.telanganatoday.com/wp-content/uploads/2024/09/mo.jpg" alt="Mohit Chauhan">
+            </div>
+            <div class="artist-name">Mohit Chauhan</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://www.hindustantimes.com/ht-img/img/2025/03/12/1600x900/sonu_nigam_1741752744629_1741752745014.jpg" alt="Sonu Nigam">
+            </div>
+            <div class="artist-name">Sonu Nigam</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://media.indulgexpress.com/indulgexpress/2025-03-12/1gdm9yx0/Shreya-Ghoshal?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true" alt="Artist 6">
+            </div>
+            <div class="artist-name">Shreya Ghoshal</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHy4HM459tbBaFHBCXzrIF_rzPl1hSzeT1Kw&s" alt="Artist 7">
+            </div>
+            <div class="artist-name">Vishal Dadlani</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://wallpapers.com/images/hd/performing-armaan-malik-uworlfvi7ug6jg0s.jpg" alt="Artist 8">
+            </div>
+            <div class="artist-name">Armaan Malik</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsv5giPLiigheqzfALDVvD86eW4cF3a-mm4Q&s" alt="Artist 9">
+            </div>
+            <div class="artist-name">AR Rahman</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://liveclefs.com/wp-content/uploads/classified-listing/2024/09/ajay-atul-contact-number.jpg" alt="Artist 10">
+            </div>
+            <div class="artist-name">Ajay-Atul</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://www.deccanchronicle.com/h-upload/2025/10/14/1967409-whatsapp-image-2025-10-14-at-101946-pm.webp" alt="Artist 11">
+            </div>
+            <div class="artist-name">Pritam</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://i.scdn.co/image/ab6761610000e5ebc9ac92d87de28795c1c49730" alt="Artist 12">
+            </div>
+            <div class="artist-name">Kishore Kumar</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://www.robinage.com/wp-content/uploads/2022/04/Bappi-Lahiri-1-1.jpg" alt="Artist 13">
+            </div>
+            <div class="artist-name">Bappi Lahiri</div>
+            <div class="artist-role">Artist</div>
+        </div>
+
+        <div class="artist-card">
+            <div class="artist-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXn13SsdIh8PfUdhbpxTQlBwNA4uFxu2bnbw&s" alt="Artist 14">
+            </div>
+            <div class="artist-name">Amit Trivedi</div>
+            <div class="artist-role">Artist</div>
+        </div>
+    </div>
+</section>
+
+<script>
+    const container = document.getElementById('fade-slides');
+    const slides = container.querySelectorAll('.slide'); // ✅ Changed from .slide-img to .slide
+    const dotsContainer = container.querySelector('.dots');
+    let index = 0;
+
+    // Create dots
+    slides.forEach((_, i) => {
+        const dot = document.createElement('div');
+        dot.className = `dot ${i === 0 ? 'active' : ''}`;
+        dot.onclick = () => showSlide(i);
+        dotsContainer.appendChild(dot);
+    });
+
+    const dots = dotsContainer.querySelectorAll('.dot');
+
+    function showSlide(newIndex) {
+        index = (newIndex + slides.length) % slides.length;
+        
+        slides.forEach((slide, i) => {
+            // Toggle active on the entire slide container
+            if (i === index) {
+                slide.classList.add('active');
+            } else {
+                slide.classList.remove('active');
+            }
+        });
+
+        dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === index);
+        });
+    }
+
+    // Navigation buttons
+    container.querySelector('.prev').onclick = () => showSlide(index - 1);
+    container.querySelector('.next').onclick = () => showSlide(index + 1);
+
+    // Auto play - advances every 6 seconds
+    setInterval(() => showSlide(index + 1), 6000);
+</script>
+</body>
+</html>
